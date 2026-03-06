@@ -1,0 +1,12 @@
+﻿@page "{id:int}"
+@model Project2.Pages.Services.DetailsModel
+
+<h1>Service Details</h1>
+
+<p><b>Name:</b> @Model.Service.Name</p>
+<p><b>Specialist:</b> @Model.Service.Specialist</p>
+<p><b>Year:</b> @Model.Service.Year</p>
+<p><b>Description:</b> @Model.Service.Description</p>
+<p><b>Price:</b> $@Model.Service.Price</p>
+
+<a asp-page="Index">Back to list</a>

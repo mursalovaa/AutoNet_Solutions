@@ -1,0 +1,34 @@
+﻿@page
+@model Project2.Pages.RegisterModel
+
+<h1>Service Registration</h1>
+
+<form method="post">
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" />
+    </div>
+
+    <div>
+        <label>Date</label>
+        <input asp-for="Date" type="date" />
+    </div>
+
+    <div>
+        <label>Service Type</label>
+        <select asp-for="ServiceType">
+            <option>Windows Optimization</option>
+            <option>Registry Optimization</option>
+            <option>System Cleaning</option>
+        </select>
+    </div>
+
+    <button type="submit">Register</button>
+
+</form>
